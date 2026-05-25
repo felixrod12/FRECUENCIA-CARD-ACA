@@ -1,0 +1,4 @@
+﻿  FRECUENCIA CARDÍACA.cpp
+C:\Users\Felix\Documents\UNMSM ING ELÉCTRICA\Mate Comp\PARCIAL\FRECUENCIA CARDÍACA\C++\FRECUENCIA CARDÍACA C++\FRECUENCIA CARDÍACA.cpp(26,34): warning C4267: '=': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\Felix\Documents\UNMSM ING ELÉCTRICA\Mate Comp\PARCIAL\FRECUENCIA CARDÍACA\C++\FRECUENCIA CARDÍACA C++\FRECUENCIA CARDÍACA.cpp(32,31): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  FRECUENCIA CARDÍACA C++.vcxproj -> C:\Users\Felix\Documents\UNMSM ING ELÉCTRICA\Mate Comp\PARCIAL\FRECUENCIA CARDÍACA\C++\FRECUENCIA CARDÍACA C++\x64\Debug\FRECUENCIA CARDÍACA C++.exe
